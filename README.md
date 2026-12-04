@@ -29,30 +29,42 @@ Shopify product page development, variant handling, cart troubleshooting, and re
 
 [View Project](https://github.com/rockyromorosa/k2-sphere-shopify)
 
+<img src="https://raw.githubusercontent.com/rockyromorosa/k2-sphere-shopify/main/01%20-%20Homepage/K2Sphere_01_Homepage_Hero.png" width="700" alt="K2 Sphere storefront">
+
 ### 2. VistaGato
 Custom Liquid sections, product carousels, responsive layouts, and storefront enhancements.
 
 [View Project](https://github.com/rockyromorosa/vistagato-shopify)
+
+<img src="https://raw.githubusercontent.com/rockyromorosa/vistagato-shopify/main/01%20-%20Homepage/VistaGato_01_Homepage.png" width="700" alt="VistaGato Shopify storefront">
 
 ### 3. PowderVitamin
 WordPress/WooCommerce-to-Shopify migration, custom product experiences, and storefront development.
 
 [View Project](https://github.com/rockyromorosa/powdervitamin-shopify)
 
+<img src="https://raw.githubusercontent.com/rockyromorosa/powdervitamin-shopify/main/01%20-%20Homepage%20Hero%20Slides/PowderVitamin_01_Hero_Slide1.png" width="700" alt="PowderVitamin Shopify storefront">
+
 ### 4. After Inked
 Shopify collection customization, purchase controls, and responsive fixes.
 
 [View Project](https://github.com/rockyromorosa/afterinked-shopify)
+
+<img src="https://raw.githubusercontent.com/rockyromorosa/afterinked-shopify/main/01%20-%20Homepage/AfterInked_01_Homepage_Hero.png" width="700" alt="After Inked Shopify storefront">
 
 ### 5. Donaldson Farms Supply
 Promotional Shopify sections, bundle merchandising, and responsive storefront customization.
 
 [View Project](https://github.com/rockyromorosa/donaldson-farms-supply-shopify)
 
+<img src="https://raw.githubusercontent.com/rockyromorosa/donaldson-farms-supply-shopify/main/01%20-%20Homepage/DonaldsonFarms_01_Homepage_Hero.png" width="700" alt="Donaldson Farms Supply Shopify storefront">
+
 ### 6. WholeParts
 Shopify product-feed verification, Google Merchant Center integration support, and troubleshooting.
 
 [View Project](https://github.com/rockyromorosa/wholeparts-shopify)
+
+<img src="https://raw.githubusercontent.com/rockyromorosa/wholeparts-shopify/main/01%20-%20Homepage/WholeParts_01_Homepage_Hero.png" width="700" alt="WholeParts Shopify storefront">
 
 ## Independent Development Project
 
