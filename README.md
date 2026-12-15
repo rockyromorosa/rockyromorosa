@@ -20,7 +20,37 @@ My background combines hands-on development with UI/UX design, allowing me to fo
 - **Design:** UI/UX, Web Design, Responsive Interfaces
 - **Development Tools:** Git, GitHub, Browser DevTools
 
+
+
+## Professional Wix Development
+
+### Hairport Extensions — Wix eCommerce Website Development
+
+**Professional Work | My Amazon Guy (MAG) | Wix / Wix Studio**
+
+During my professional work at My Amazon Guy (MAG), I developed and refined the latest version of the Hairport Extensions website using Wix.
+
+**My Development Work:**
+- Website redesign and branded page layouts
+- eCommerce storefront and product browsing interfaces
+- Salon services and appointment presentation
+- Mobile salon services and booking interfaces
+- Gallery and visual portfolio layouts
+- Academy course and enrollment presentation
+- Contact forms and customer inquiry interfaces
+- Consistent UI/UX styling across website pages
+
+[View GitHub Project](https://github.com/rockyromorosa/hairport-extensions-wix-development)
+
+[Visit Live Website](https://www.hairportextensions.com/)
+
+![Hairport Extensions Website](https://raw.githubusercontent.com/rockyromorosa/hairport-extensions-wix-development/main/images/homepage-hero.webp)
+
+---
+
 ## Professional Shopify Projects
+
+
 
 The following projects document work I completed or contributed to during my time at My Amazon Guy.
 
