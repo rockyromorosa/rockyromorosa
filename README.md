@@ -22,6 +22,54 @@ My background combines hands-on development with UI/UX design, allowing me to fo
 
 
 
+## AI & Python Development Projects
+
+### OpsMind AI — Python RAG Knowledge Assistant
+
+**Wolfox88 — Professional Experience & Portfolio Reconstruction | Python / FastAPI / OpenAI API / RAG**
+
+
+OpsMind AI is a portfolio reconstruction inspired by my previous professional development experience at Wolfox88, demonstrating Python backend development, REST API architecture, intelligent knowledge retrieval, and AI-powered application engineering.
+
+
+**My Development Work:**
+- Python backend development using FastAPI
+- REST API architecture and interactive Swagger documentation
+- Retrieval-Augmented Generation (RAG) architecture
+- OpenAI API and semantic embedding integration
+- Knowledge retrieval with supporting source references
+- Responsive web application interface
+- Input validation and graceful offline fallback
+- Automated testing, Docker configuration, and GitHub Actions CI
+
+**Technology Stack:** Python, FastAPI, OpenAI API, Pydantic, REST API, HTML, CSS, JavaScript, Pytest, Docker, GitHub Actions
+
+[View GitHub Project](https://github.com/rockyromorosa/opsmind-ai-engineering-portfolio)
+
+
+#### Application Interface
+
+![OpsMind AI Homepage](https://raw.githubusercontent.com/rockyromorosa/opsmind-ai-engineering-portfolio/main/iimages/opsmind-home.png)
+
+#### Knowledge Assistant & Source References
+
+![OpsMind AI Knowledge Assistant](https://raw.githubusercontent.com/rockyromorosa/opsmind-ai-engineering-portfolio/main/iimages/opsmind-answer.png)
+
+#### REST API & Swagger Documentation
+
+![OpsMind AI REST API](https://raw.githubusercontent.com/rockyromorosa/opsmind-ai-engineering-portfolio/main/iimages/opsmind-api.png)
+
+#### Python Development Environment
+
+![OpsMind AI VS Code Development](https://raw.githubusercontent.com/rockyromorosa/opsmind-ai-engineering-portfolio/main/iimages/opsmind-vscode.png)
+
+
+*Portfolio reconstruction using synthetic operational data. No proprietary company code or confidential business information is included. AI-generated answers and semantic retrieval require a configured OpenAI API key.*
+
+
+---
+
+
 ## Professional Wix Development
 
 ### Hairport Extensions — Wix eCommerce Website Development
